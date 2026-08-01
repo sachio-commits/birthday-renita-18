@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+  
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Happy Birthday Renita 🎂</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  
+  </head>
+
+<body>
+  
+  <div class="background">
+    
+    <span>🎈</span>
+    <span>🎁</span>
+    <span>✨</span>
+    <span>💖</span>
+    <span>🎀</span>
+    <span>⭐</span>
+    <span>🧸</span>
+    <span>🎉</span>
+  
+  </div>
+
+<div id="welcome" class="card">
+  
+  <h1>🎉 Happy Birthday 🎉</h1>
+  
+  <h2>Renita Julianti</h2>
+  
+  <p>Ada surprise kecil nih buat kamu🤍</p>
+  
+  <button onclick="mulai()">
+    
+    Klik Aku 🧸
+  
+  </button>
+
+</div>
+  
+
+<div id="amplop" class="card hidden">
+  
+  <div class="envelope" onclick="bukaSurat()">
+    
+    💌
+  
+  </div>
+  
+  <p>Klik amplopnya yaa 🤍</p>
+
+</div>
+  
+
+<div id="surat" class="card hidden">
+  
+  <h2>For Renita 🎀</h2>
+  
+  <p>
+    
+    𝐖𝐨𝐲𝐲𝐲...
+    𝐒𝐞𝐥𝐚𝐦𝐚𝐭 𝐮𝐥𝐚𝐧𝐠 𝐭𝐚𝐡𝐮𝐧 𝐲𝐚! 🤍
+    𝐒𝐞𝐦𝐨𝐠𝐚 𝐩𝐚𝐧𝐣𝐚𝐧𝐠 𝐮𝐦𝐮𝐫. 
+    𝐒𝐞𝐡𝐚𝐭 𝐬𝐞𝐥𝐚𝐥𝐮. 
+    𝐒𝐞𝐦𝐨𝐠𝐚 𝐬𝐞𝐦𝐮𝐚 𝐢𝐦𝐩𝐢𝐚𝐧𝐦𝐮 𝐭𝐞𝐫𝐜𝐚𝐩𝐚𝐢.
+    𝐒𝐞𝐦𝐨𝐠𝐚 𝐬𝐞𝐥𝐚𝐥𝐮 𝐦𝐞𝐦𝐛𝐚𝐧𝐠𝐠𝐚𝐤𝐚𝐧 𝐨𝐫𝐚𝐧𝐠 𝐭𝐮𝐚. 
+    𝐃𝐚𝐧 𝐬𝐞𝐦𝐚𝐧𝐠𝐚𝐭 𝐭𝐞𝐫𝐮𝐬 𝐛𝐞𝐥𝐚𝐣𝐚𝐫 𝐧𝐠𝐨𝐝𝐢𝐧𝐠𝐧𝐲𝐚.
+    wkwk...
+  
+  </p>
+  
+  <button onclick="mulaiSlide()">
+    
+    Lanjut 📸
+  
+  </button>
+
+</div>
+  
+
+<div id="foto" class="card hidden">
+  
+  <img id="gambar" src="IMG-20260704-WA0017.jpg">
+
+</div>
+  
+
+<div id="akhir" class="card hidden">
+  
+  <h1>💖 The End 💖</h1>
+  
+  <p id="typing"></p>
+  
+  <button onclick="ulang()">
+    
+    🔄 Replay
+  
+  </button>
+
+</div>
+  
+
+<audio id="musik" loop>
+  
+  <source src="music.mp3" type="audio/mpeg">
+
+</audio>
+  
+  <script src="script.js"></script>
+
+</body>
+
+</html>
